@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional Cover Letter</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&family=Playfair+Display:wght@400;600;700&display=swap');
+        
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: #f8f9fa;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+            color: white;
+            clip-path: polygon(0 0, 100% 0, 100% 85%, 0 100%);
+        }
+        
+        .header-title {
+            font-family: 'Playfair Display', serif;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        
+        .card {
+            transition: all 0.3s ease;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+        
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+        }
+        
+        .highlight {
+            position: relative;
+            display: inline-block;
+        }
+        
+        .highlight::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 30%;
+            background-color: rgba(106, 17, 203, 0.2);
+            z-index: -1;
+            transition: all 0.3s ease;
+        }
+        
+        .highlight:hover::after {
+            height: 50%;
+            background-color: rgba(106, 17, 203, 0.3);
+        }
+        
+        .skill-badge {
+            transition: all 0.3s ease;
+        }
+        
+        .skill-badge:hover {
+            transform: scale(1.1);
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+        
+        .animated-border {
+            position: relative;
+        }
+        
+        .animated-border::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 0;
+            height: 2px;
+            background: linear-gradient(to right, #6a11cb, #2575fc);
+            transition: width 0.3s ease;
+        }
+        
+        .animated-border:hover::after {
+            width: 100%;
+        }
+        
+        .floating {
+            animation: floating 3s ease-in-out infinite;
+        }
+        
+        @keyframes floating {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+            100% { transform: translateY(0px); }
+        }
+    </style>
+</head>
+<body>
+    <div class="min-h-screen flex flex-col">
+        <!-- Header Section -->
+        <header class="header py-16 px-6 md:px-12 lg:px-24">
+            <div class="container mx-auto">
+                <h1 class="header-title text-3xl md:text-4xl lg:text-5xl font-bold mb-4">Zhixue Bo</h1>
+                <h2 class="text-xl md:text-2xl font-light">UI/UX Designer & Creative Developer</h2>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="flex-grow p-6 md:p-12 lg:p-24 container mx-auto">
+           
+            <!-- Cover Letter Content -->
+            <div class="bg-white rounded-xl shadow-lg p-8 md:p-12 relative overflow-hidden">
+                <div class="absolute -right-8 -top-8 w-32 h-32 bg-purple-100 rounded-full opacity-20"></div>
+                <div class="absolute -left-8 -bottom-8 w-40 h-40 bg-blue-100 rounded-full opacity-20"></div>
+                
+                <div class="relative z-10">
+                    <h2 class="text-2xl md:text-3xl font-bold mb-6 text-gray-800">Dear Hiring Manager,</h2>
+                    
+                    <div class="space-y-4 text-gray-700">
+                        <p>
+                            As a <span class="highlight">passionate UI/UX Designer</span> with expertise in <span class="highlight">web design, 3D modeling, and data visualization</span>, I'm excited to apply for this position. My background in both <span class="highlight">technical development</span> and <span class="highlight">visual design</span> allows me to create seamless user experiences that are both beautiful and functional.
+                        </p>
+                        
+                        <p>
+                            What particularly excites me about your organizations is the opportunity to contribute to <span class="highlight">large, collaborative teams</span> where I can both share my creative vision and learn from industry-leading designers. My aesthetic sensibility—rooted in a deep appreciation for <span class="highlight">beautifully crafted interfaces</span>—drives me to create designs that delight users while solving business problems.
+                        </p>
+                        
+                        <p>
+                            I bring <span class="highlight">proven success</span> in independently taking projects from wireframe prototypes to polished, SEO-optimized deployments that significantly increase engagement metrics. My experience spans:
+                        </p>
+                        
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+                            <div class="flex items-start">
+                                <div class="text-purple-500 mr-2 mt-1"><i class="fas fa-check-circle"></i></div>
+                                <span>Cross-functional team leadership</span>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="text-purple-500 mr-2 mt-1"><i class="fas fa-check-circle"></i></div>
+                                <span>AI-assisted prototyping</span>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="text-purple-500 mr-2 mt-1"><i class="fas fa-check-circle"></i></div>
+                                <span>Data-driven design decisions</span>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="text-purple-500 mr-2 mt-1"><i class="fas fa-check-circle"></i></div>
+                                <span>Client-facing presentations</span>
+                            </div>
+                        </div>
+                        
+                        <p>
+                            My ability to <span class="highlight">quickly master new tools</span> and <span class="highlight">bridge communication gaps</span> between technical and non-technical stakeholders allows me to deliver solutions that exceed expectations. I'm particularly proud of improving conversion rates by <span class="highlight">37%</span> on my most recent e-commerce project through strategic UX improvements.
+                        </p>
+                        
+                        <p>
+                            I would welcome the opportunity to discuss how my <span class="highlight">innovative approach</span> to design and my <span class="highlight">results-driven mindset</span> could contribute to your teams. Thank you for your time and consideration—I look forward to the possibility of speaking with you soon.
+                        </p>
+                    </div>
+                    
+                    <div class="mt-8">
+                        <h3 class="text-xl font-bold mb-4 text-gray-800">Warm regards,</h3>
+                        <div class="flex items-center">
+                            <div class="w-16 h-16 rounded-full overflow-hidden mr-4">
+                                <img src="https://media.licdn.com/dms/image/v2/D5603AQE-g9lJmZlLDQ/profile-displayphoto-scale_200_200/B56Zfnt309HEAY-/0/1751939252002?e=1756944000&v=beta&t=u-UqcXa91rlljdeW8r9sIEhXoM2jfepH-EAMbeO_UPU">
+                            </div>
+                            <div>
+                                <p class="font-bold text-gray-800">Evans Bo</p>
+                                <p class="text-gray-600">UI/UX Designer</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Skills Section -->
+            <div class="mt-16">
+                <h3 class="text-2xl font-bold mb-6 text-center text-gray-800">Core Competencies</h3>
+                <div class="flex flex-wrap justify-center gap-4">
+                    <div class="skill-badge bg-gradient-to-r from-purple-100 to-blue-100 px-4 py-2 rounded-full text-purple-800 font-medium">
+                        UI/UX Design <i class="fas fa-paint-brush ml-1"></i>
+                    </div>
+                    <div class="skill-badge bg-gradient-to-r from-blue-100 to-cyan-100 px-4 py-2 rounded-full text-blue-800 font-medium">
+                        3D Modeling <i class="fas fa-cube ml-1"></i>
+                    </div>
+                    <div class="skill-badge bg-gradient-to-r from-green-100 to-teal-100 px-4 py-2 rounded-full text-green-800 font-medium">
+                        Data Visualization <i class="fas fa-chart-line ml-1"></i>
+                    </div>
+                    <div class="skill-badge bg-gradient-to-r from-yellow-100 to-orange-100 px-4 py-2 rounded-full text-yellow-800 font-medium">
+                        AI Prototyping <i class="fas fa-robot ml-1"></i>
+                    </div>
+                    <div class="skill-badge bg-gradient-to-r from-red-100 to-pink-100 px-4 py-2 rounded-full text-red-800 font-medium">
+                        Web Development <i class="fas fa-code ml-1"></i>
+                    </div>
+                    <div class="skill-badge bg-gradient-to-r from-indigo-100 to-violet-100 px-4 py-2 rounded-full text-indigo-800 font-medium">
+                        Client Communication <i class="fas fa-comments ml-1"></i>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- Footer -->
+        <footer class="bg-gray-900 text-white py-8 px-6 text-center">
+            <div class="container mx-auto">
+                <div class="flex justify-center space-x-6 mb-4">
+                    <a href="#" class="text-gray-300 hover:text-white transition">
+                        <i class="fab fa-linkedin-in text-2xl"></i>
+                    </a>
+                    <a href="#" class="text-gray-300 hover:text-white transition">
+                        <i class="fab fa-dribbble text-2xl"></i>
+                    </a>
+                    <a href="#" class="text-gray-300 hover:text-white transition">
+                        <i class="fab fa-behance text-2xl"></i>
+                    </a>
+                </div>
+                <p class="text-gray-400">© 2025 Evans Bo. All rights reserved.</p>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>
